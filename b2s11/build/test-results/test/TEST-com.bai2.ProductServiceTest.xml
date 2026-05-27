@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.bai2.ProductServiceTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-05-27T17:04:22.841Z" hostname="LUYENDV" time="0.844">
+  <properties/>
+  <testcase name="shouldThrowExceptionWhenProductNotFound()" classname="com.bai2.ProductServiceTest" time="0.811"/>
+  <testcase name="shouldAddStockSuccessfully()" classname="com.bai2.ProductServiceTest" time="0.007"/>
+  <testcase name="shouldCallSaveAfterUpdatingStock()" classname="com.bai2.ProductServiceTest" time="0.003"/>
+  <testcase name="shouldSubtractStockSuccessfully()" classname="com.bai2.ProductServiceTest" time="0.003"/>
+  <testcase name="shouldThrowExceptionWhenStockBecomesNegative()" classname="com.bai2.ProductServiceTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
